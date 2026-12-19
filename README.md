@@ -9,9 +9,8 @@ Official implementation of **"MoRE-DETR: Adaptive Recursive Reasoning with Visio
 ## ✅ TODO List:
 
 - [✅] Release environment setup instructions
-- [ ] Release data preparation scripts
-- [ ] Release model and training configurations
-- [ ] Release the core model implementation
+- [✅] Release model and training configurations
+- [✅] Release the core model implementation
 
 ## 🛠️ Environment Setup:
 
@@ -23,6 +22,31 @@ python -m pip install torch==2.4.0 torchvision==0.19.0 --index-url https://downl
 python -m pip install -r requirements.txt
 python -m pip install --no-build-isolation -e ./detectron2
 python -m pip install --no-build-isolation -e .
+```
+
+## Directory Structure
+
+```bash
+workspace/
+├── MoRE-DETR/
+│   ├── configs/common/data/
+│   ├── projects/focus_detr/
+│   ├── tools/train_net.py
+│   └── pre-trained/
+│       └── resnet_torch/
+│           └── R-50.pkl
+├── InternVL3_5-1B-Instruct/
+│   ├── config.json
+│   ├── model.safetensors
+│   └── ...  # tokenizer files and model code
+└── datasets/
+    └── DOTA_HBB/
+        ├── annotations/
+        │   ├── train.json
+        │   └── val.json
+        └── images/
+            ├── train/
+            └── val/
 ```
 
 ## Training
